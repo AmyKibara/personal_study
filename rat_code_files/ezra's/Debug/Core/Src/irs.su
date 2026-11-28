@@ -1,0 +1,7 @@
+../Core/Src/irs.c:27:10:readIR	24	static
+../Core/Src/irs.c:43:10:readLeftIR	8	static
+../Core/Src/irs.c:48:10:readFrontLeftIR	8	static
+../Core/Src/irs.c:53:10:readFrontRightIR	8	static
+../Core/Src/irs.c:59:10:readRightIR	8	static
+../Core/Src/irs.c:68:10:analogRead	48	static
+../Core/Src/irs.c:129:6:HAL_ADC_ConvCpltCallback	16	static

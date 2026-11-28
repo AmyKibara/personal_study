@@ -1,0 +1,4 @@
+../Core/Src/encoders.c:13:6:updateEncoders	1
+../Core/Src/encoders.c:31:9:getRightEncoderCounts	1
+../Core/Src/encoders.c:32:9:getLeftEncoderCounts	1
+../Core/Src/encoders.c:34:6:resetEncoders	1

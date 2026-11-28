@@ -1,0 +1,111 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap'); */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --BG-COLOR:rgba(0, 0, 0, 0.801);
+    --FONT-COLOR:peachpuff;
+}
+@media (prefers-color-scheme:light){
+    :root{
+        --BG-COLOR:peachpuff;
+        --FONT-COLOR:rgba(0, 0, 0, 0.801);
+    }   
+}
+@media (prefers-reduced-motion:no-preference){
+   html{
+    scroll-behavior: smooth;
+} 
+}
+body{
+    color:var(--FONT-COLOR);
+    background-color: var(--BG-COLOR);
+    font: 1.25rem 'Arial Narrow', cursive , sans-serif;
+}
+header, footer{
+    background-color: var(--FONT-COLOR);
+    color: var(--BG-COLOR);
+    text-align: center;
+    width: 100%;
+}
+footer{
+    position: fixed;
+    bottom: 0; 
+}
+footer a{
+    display: inline-block;
+    width: 40%;
+    padding: 3px;
+}
+
+nav ul{
+    display: flex;
+    flex-flow: row wrap;
+}
+nav a, footer a{
+    text-decoration: underline;
+    color: var(--BG-COLOR); 
+}
+a{
+    color: var(--FONT-COLOR);
+}
+nav a:focus-within{
+    color: var(--FONT-COLOR);
+    background-color: var(--BG-COLOR);
+}
+.nav__li{
+    list-style-type: none;
+    padding: 5px;
+    font:inherit;  
+}
+.kenji{
+    font-size: 3rem;
+    padding: 15px;
+}
+input{
+    width:150px;
+    height: 1.8em;
+    background-color: var(--FONT-COLOR);
+    border: none;
+    border-radius: 15px;
+    padding-left: 15px;
+    font-family:'Noto Serif JP' ;
+}
+section{
+    margin: 20px auto;
+    max-width: 600px;
+    border: 2px solid var(--FONT-COLOR);
+    border-radius: 15px;
+    display: flex;
+    flex-flow:column nowrap;
+    align-items: center;
+    padding: 15px;
+}
+button:not(.prize){
+    margin:10px;
+    width:25%;
+    height:30px;
+    background-color: var(--BG-COLOR);
+    color: var(--FONT-COLOR);
+    border: 2px solid var(--FONT-COLOR);
+    border-radius: 15px;
+    text-decoration: underline;
+}
+div{
+    width:0;
+    height:0;
+    color: transparent;
+}
+/* .prize{
+    width:100%;
+    text-align: center;
+    padding: 15px;
+    color: var(--FONT-COLOR);
+    font-weight: bold;
+    border: none;
+    border-radius: 2px;
+    background:repeating-linear-gradient(90deg, var(--FONT-COLOR), transparent, var(--FONT-COLOR));
+} */
+

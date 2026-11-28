@@ -1,0 +1,32 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(247, 233, 216);
+    color: rgb(13, 13, 16);
+    font:1.25rem 'Gabriola', sans-serif;
+    font-weight: 600;
+    text-shadow: 1px 1px 3px rgb(247, 198, 238);
+}
+header, footer{
+    font-weight: 900;
+    text-align: center;
+    font-style:italic;
+    font:1.4rem 'Gabriola' Helvetica, sans-serif;
+    background: url(unordered-books.jpg);
+    background-size: 100%;
+    padding: 20px;
+    color: rgb(251, 251, 251);
+    text-shadow: 1px 1px 3px black;
+
+}
+main{
+    margin: 20px 5px;
+}
+p{
+    padding: 10px 0;
+}
+.emo{
+    font-style: normal;
+}

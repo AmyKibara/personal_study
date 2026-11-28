@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "More stuff",
+			"path": "."
+		},
+		{
+			"name": "SHtuff",
+			"path": "../SHtuff"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "More stuff"
+	}
+}

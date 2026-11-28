@@ -1,0 +1,2 @@
+../Core/Src/irs.c:7:10:analogRead	32	static
+../Core/Src/irs.c:22:10:readIR	24	static

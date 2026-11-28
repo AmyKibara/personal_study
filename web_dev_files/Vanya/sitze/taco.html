@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kit">
+    <meta name="description" content="foods">
+    <title>Tacos!</title>
+    <link rel="stylesheet" href="..//css/taoc.css">
+    <link rel="icon" href="pics/taco.png">
+    <script src="taco.js" defer></script>
+</head>
+<body>
+   <header class="header">
+    <h1 class="header__h1">Tantalizingly Tasty Tacos</h1>
+    <nav class="header__nav">
+        <ul class="header__ul">
+            <li><a href="#menu">Menu items</a></li>
+            <li><a href="tacos.html" target="_blank">Store hours</a></li>
+            <li><a href="tacoos.html" target="_blank">Contact</a></li>
+            <li><a href="new.html" target="_blank">About TTT</a></li>
+        </ul>
+    </nav>
+   </header> 
+   <section class="hero">
+    <h2 class="hero__h2">Y'all hungry?</h2>
+        <figure>
+            <img src="pics/zza.png" alt="cookin'" title="cookin'" width="700" height="500">
+            <figcaption class="offscreen">You seriously deserve this rn!</figcaption>
+        </figure>
+    </section>
+   <main class="main"> 
+    <article id="menu" class="main__article menu">
+        <h2 class="menu__h2">Menu Items</h2>
+        <table class="menu__container">
+            <caption class="offscreen">Taco Time!</caption>
+            <thead>
+                <tr>
+                    <th class="menu__header">Tacos</th>
+                    <th class="menu__header" scope="col"><abbr title="Quantity">Qty</abbr></th>
+                    <th class="menu__header" scope="col">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row" rowspan="3" class="menu__cr menu__header">Crunchy</th>
+                    <td class="menu__item">1</td>
+                    <td class="menu__item">1.50$</td>
+                </tr>
+                <tr>
+                    <td class="menu__item">2</td>
+                    <td class="menu__item">2.50$</td>
+                </tr>
+                <tr>
+                    <td class="menu__item">3</td>
+                    <td class="menu__item">3.25$$</td>
+                </tr>
+                <tr>
+                    <th scope="row" rowspan="3" class="menu__sf menu__header">Soft</th>
+                    <td class="menu__item">1</td>
+                    <td class="menu__item">2.00$</td>
+                </tr>
+                <tr>
+                    <td class="menu__item">2</td>
+                    <td class="menu__item">3.50$</td>
+                </tr>
+                <tr>
+                    <td class="menu__item">1</td>
+                    <td class="menu__item">4.50$</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td class="menu__item menu__fd" colspan="3">Fries &amp; drinks at 2.00$</td>
+                </tr>
+            </tfoot>
+        </table>
+    </article>
+    <p class="centre">
+    <a href="#">Back to top</a>
+    </p>
+    <hr>
+   </main>
+   <footer class="footer">
+    <p>
+       <span class="nowrap"> Copyright &copy; <time id="year"></time></span> <span class="nowrap">Triple T's</span></p>
+   </footer>
+</body>
+</html>

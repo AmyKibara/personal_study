@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --BGCOLOR:#242424;
+    --COLOR:rgba(248, 70, 5, 0.847);
+    --COLOR2:white;
+}
+@media (prefers-color-mode:light){
+    :root{
+        --BGCOLOR:orangered;
+        --COLOR:#151515;
+    }
+}
+body{
+    background-color: var(--BGCOLOR);
+    color: var(--COLOR);
+    font-family: Helvetica, sans-serif;
+    font-size: 2rem;
+}
+.day_btn{
+    width:100px;
+    height:50px;
+    color: var(--BGCOLOR);
+    background-color: var(--COLOR2);
+    border:none;
+    
+}
+.alternate{
+    background-color: var(--COLOR);
+}
+.check_btn{
+    width: 150px;
+    height:30px;
+    border-radius: 15px;
+    background-color: var(--COLOR);
+    color: var(--COLOR2);
+    border:none;
+    margin-bottom: 10px;
+}
+
+.study_area{
+    border:2px solid yellow;
+    border-radius:15px;
+    text-align: center;
+    max-width:600px;
+    min-height: 300px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+.symbol{
+    margin:3rem;
+    font-size: 3rem;
+}
+.response{
+    margin: 10px;
+    line-height: 2rem;
+    max-width:200px;
+    background-color: whitesmoke;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding-left: 10px;
+}

@@ -1,0 +1,10 @@
+../Core/Src/main.c:78:5:main	24	static
+../Core/Src/main.c:156:6:SystemClock_Config	88	static
+../Core/Src/main.c:198:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:250:13:MX_TIM1_Init	56	static
+../Core/Src/main.c:300:13:MX_TIM2_Init	56	static
+../Core/Src/main.c:349:13:MX_TIM4_Init	48	static
+../Core/Src/main.c:408:13:MX_DMA_Init	16	static
+../Core/Src/main.c:426:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:462:20:Get_HADC1_Ptr	4	static
+../Core/Src/main.c:472:6:Error_Handler	4	static,ignoring_inline_asm

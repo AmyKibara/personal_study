@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challed</title>
+    <link rel="stylesheet" href="chall.css">
+</head>
+<body>
+    <section class="purchase">
+    <h1 id="start">Hi!</h1>
+    <p>You currently have <span id="plus">0</span> secrets.</p>
+    <button onclick="increase()" id="add">➕</button>
+    <button onclick="decrease()" id="minus">➖</button>
+      <img src="book+tea.jpg" alt="book and tea" width="500px">
+      <p class="diary">😚Purchase diary to talk to yourself and feel special😚.</p>
+      <button id="buy" onclick="error()" >Purchase Now!</button>
+      <p class="err" id="err"></p>
+    </section>
+    <div class="calcute">
+        <h3>Calcutailor!</h3>
+       <button class="moreless" onclick="onemore()">+1</button><button class="moreless" onclick="twomore()">-1</button>
+       <br>
+       <span id="num-1"></span>
+       <br>
+       <span id="sign"></span>
+       <br>
+       <span id="num-2"></span>
+       <br>
+       <button class="moreless" onclick="oneless()">+1</button><button class="moreless" onclick="twoless()">-1</button>
+       <button class="sumit" onclick="add()">Add</button>
+       <button class="sumit" onclick="subtract()">Subract</button>
+       <button class="sumit" onclick="divide()">Divide</button>
+       <button class="sumit" onclick="multiply()">Multiply</button>
+       <p>Result = <span id="result"> </span></p>
+    </div>
+ <script src="chall.js"></script>   
+</body>
+</html>

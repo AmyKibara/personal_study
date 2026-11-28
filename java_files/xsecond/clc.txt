@@ -1,0 +1,3 @@
+clc for clearing command window
+clearvars for deleting all variables
+whos to see all vars

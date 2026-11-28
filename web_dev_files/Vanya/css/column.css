@@ -1,0 +1,40 @@
+
+body{
+    
+    font-size: 1.25rem;
+    font-family: cursive;
+}
+
+.col{
+    /* column-count: 4;
+    column-width:250px; */
+    columns: 4 250px;
+    column-rule: 3px solid lightgreen;
+    column-gap: 3rem;
+}
+
+.col p{
+  margin-top: 0;  
+}
+
+.col h2{
+    margin-top: 0;
+    background-color: #333;
+    color:#fff;
+    padding: 1rem;
+    break-inside: avoid;
+    break-before: column;
+    }
+ .col .hahaha{
+    font-size: 3rem;
+    text-align: center;
+    color: aqua;
+    column-span:all ;
+    margin-top: 2rem;
+}    
+
+.brr{
+   white-space: nowrap; 
+}
+
+

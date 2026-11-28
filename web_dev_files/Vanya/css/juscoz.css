@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /* padding:10%; */
+    font-size:1.5rem;
+    /* color:chocolate; */
+    font-family:Arial, Helvetica, sans-serif;
+    background-image: url('../sitze/pics/craft.png');
+    
+ }
+
+ 
+
+ a{
+  /* text-decoration:none;  
+  cursor:pointer;
+  color:chartreuse; */
+  color:hsl(348, 83%, 47%);
+}
+
+/* a:visited{
+    color:brown;
+} */
+
+a:hover, a:focus{
+    /* color:hsl(323, 83%, 47%); opacity:0.7;*/
+    color:hsl(348, 83%, 47%, 0.5);
+    background:greenyellow;
+}
+a:active{
+    color:coral;
+}
+
+.tree{
+margin: 10rem 0;
+background-color: aqua;
+position: sticky;
+}
+
+.tree:first-child{
+    margin-top: 0;
+}
+.tree:last-child{
+margin-bottom: 0;
+}

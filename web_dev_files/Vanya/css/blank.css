@@ -1,0 +1,55 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-size: 1.25rem;
+    font-family: cursive;
+}
+.nowrap{
+    white-space: nowrap;
+}
+.blink{
+   width: 50%; 
+   height:30%;
+   background-color: lightcoral;
+   color: aqua;
+   padding: 1.6rem;
+   line-height: 0.8;
+}
+
+.left{
+    float: right;
+    margin-right:1rem;
+    background-color: aqua;
+    padding: 1.6rem;
+    width: 50%;
+    height: 60%;
+    border-top: 6px ridge violet;
+    outline: 3px dotted red;
+    outline-offset: -15px;
+    
+}
+.right{
+    float: right;
+    margin-left:1rem;
+}
+.clear{
+    clear:both;
+    background-color: blue;
+    width: 50%;
+    height:50%;
+    border: 5px solid #333;
+    border-radius: 4px;
+    margin: 0 auto;
+
+    
+}
+
+section{
+    background-color: bisque;
+    border: 1px solid #333;
+    padding: 1.5rem;
+    display: flow-root;
+}
+

@@ -1,0 +1,31 @@
+:root{
+--BGCOLOR:#151515;
+--COLOR:orangered;
+}
+@media (prefers-color-scheme:dark){
+    :root{
+        --BGCOLOR:rgb(255, 154, 118);
+        --COLOR:#0e0d0d;
+        } 
+}
+body{
+    background-color: var(--BGCOLOR);
+    color: var(--COLOR);
+    font: 1.25rem 'Helvetica';
+    text-align: center;
+}
+.tryme{
+    width:50%;
+    height:40px;
+    background-color: var(--COLOR);
+    color:var(--BGCOLOR);
+    border: none;
+    border-radius: 15px;
+}
+img{
+    width:150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px;
+    border:4px double var(--COLOR);
+}

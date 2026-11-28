@@ -1,0 +1,27 @@
+html {
+    font-size: 22px;
+}
+
+body {
+    background-color: rgba(12, 12, 12, 0.699);
+    color: rgb(237, 234, 243);
+}
+
+a {
+    color:aliceblue
+}
+
+a:visited {
+color: lightcoral
+}
+
+a:hover, a:active{
+    color:brown;
+}
+
+table, tr, th, td, caption {
+border: 1px solid #eee;
+font-family: 'Courier New', Courier, monospace;
+border-collapse: collapse;
+padding: 0.5rem;
+}

@@ -1,0 +1,4 @@
+../Core/Src/motors.c:10:7:limitPWM	16	static
+../Core/Src/motors.c:23:6:setMotorLPWM	16	static
+../Core/Src/motors.c:46:6:setMotorRPWM	16	static
+../Core/Src/motors.c:60:6:resetMotors	4	static

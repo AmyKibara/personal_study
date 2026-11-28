@@ -1,0 +1,7 @@
+{
+    "firstname" : "Kit", 
+    "lastname" : "Scratchy",
+    "meals" : ["fish", "beef", "milk"],
+    "age" : 90,
+    "children" : [{"name": "Luna", "age" : 15}, {"name": "Skylar", "age": 67}]
+}

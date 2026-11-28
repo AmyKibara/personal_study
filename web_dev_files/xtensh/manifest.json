@@ -1,0 +1,12 @@
+{
+    "manifest_version" : 3,
+    "version" : "1.0",
+    "name": "tracker",
+    "action": {
+        "default_popup" : "xtensh.html",
+        "default_icon" : "shoep.jpg"
+    },
+    "permissions":[
+        "tabs"
+    ]
+}

@@ -1,0 +1,9 @@
+CMD java
+C:\Users\user>set path=C:\Program Files\Java\jdk-23\bin
+C:\Users\user>cd C:\Users\user\OneDrive\Desktop\txts
+C:\Users\user\OneDrive\Desktop\txts>javac Sup_dog.java
+C:\Users\user\OneDrive\Desktop\txts>java Sup_dog
+Sup doggy
+
+Jar file: PS C:\-VEES\Repet_ j\xsecond> jar cfe MYappp.jar Main xsecond2.class
+for image icon, the image gotta be converted by icoconvert.com to an ico file, then launch4 creates an exe with the custom icon, from launch4j.souceforge.net--download--select output destination, myapp.exe; jar file myap.jar; icon myicon.ico; bundled jre path-path of jdk jdk23-all of it; then build; can delete the rest

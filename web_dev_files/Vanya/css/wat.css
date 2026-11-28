@@ -1,0 +1,61 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font:1.25rem cursive;
+    background-color: rgb(73, 73, 100);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    grid-template-rows: minmax(150px, auto);
+}
+header,footer{
+    background-color: antiquewhite;
+    
+}
+header{
+    position: sticky;
+    top: 0;
+}
+footer{
+    position: sticky;
+    bottom: 0;
+}
+nav{
+    background-color: aquamarine;
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-evenly;
+      
+}
+
+.slee{
+    margin:2rem;
+    padding: 2rem;
+    background-color: rgb(11, 95, 95);
+    border: 3px solid rgb(188, 219, 14);
+    border-radius: 30px;
+    
+}
+img{
+    border: 5px double red;
+    border-radius: 50%;
+}
+p{
+    margin:20px auto 5px;
+    font-size: 1.7rem;
+}
+
+@media  screen and (min-width:768px) {
+    
+}
+
+
+
+
+
+
+

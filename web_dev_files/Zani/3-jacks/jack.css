@@ -1,0 +1,133 @@
+:root{
+    --COLOR:rgb(213, 219, 20);
+    --BG-COLOR:#16500e;
+}
+
+body{
+    font:1.25rem 'Trebuchet MS';
+    font-weight: 600;
+    height:calc(100vh - 35px);
+    max-width:80%;
+    margin:0 auto;
+    background:radial-gradient(rgb(213, 219, 20), #0d3c07);
+    text-align: center;
+}
+h1{
+    padding-bottom: 15px;
+    color: gold;
+    text-shadow:2px 2px 5px black;
+    display: block;
+    width: 100%;
+}
+p{
+    padding-top: 10px;
+}
+main button{
+    width:200px;
+    padding:10px;
+    font:inherit;
+    background-color: var(--BG-COLOR);
+    color: var(--COLOR);
+    border: 2px ridge rgb(199, 71, 71);
+    border-radius:5px;
+    display: flex;
+    flex-flow: column wrap;
+    margin: 10px auto;
+    align-items: center;
+}
+.rules{
+    background-color: rgba(229, 232, 214, 0.927);
+    color: rgb(28, 29, 22);
+    width:50%;
+    margin-top:3em;
+    border: 0;
+    border-radius: 0;
+    text-align: left;
+    font-weight: 100;
+}
+.header__section{
+    width:calc(20% - 15px);
+    height: auto;
+    position: fixed;
+    border: 2px dotted rgb(249, 235, 235);
+    left: 0;
+    padding: 3px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+
+}
+nav ul{
+    margin-left:-38px;
+    width: 100%;
+    list-style-type: none;
+}
+.bets__button{
+    width: 80%;
+    margin-right: 20px;
+    display: block;
+    margin-top:15px;
+}
+.header__button{
+    background-color:transparent;
+    display: block;
+    border: none;
+    width: 48px;
+    height:48px;
+    position: relative;
+    margin-top: -25px;
+    margin-left: -20px;
+}
+.button__div, .button__div::before, .button__div::after{
+    background-color:wheat;
+    position:absolute;
+    width:40px;
+    height:6px;
+    border-radius: 2px;
+}
+.button__div::before, .button__div::after{
+    content:""
+}
+.button__div::before{
+    transform:translate(-20px, -12px);
+}
+.button__div::after{
+    transform:translate(-20px, 12px);
+}
+:is(.header__section:hover, .header__section:focus-within) .button__div{
+    background-color: transparent;
+}
+:is(.header__section:hover, .header__section:focus-within) .button__div::after{
+    transform: translateX(-20px) rotate(45deg);
+}
+:is(.header__section:hover, .header__section:focus-within) .button__div::before{
+    transform: translateX(-20px) rotate(-45deg);
+}
+:is(.header__section:hover, .header__section:focus) nav{
+    display: block;
+}
+nav{
+    display: none;
+}
+header p:first-child{
+    font-size: 1.25rem;
+    font-weight: bolder;
+    color:black;
+    font-style: italic;
+    padding: 0;
+    text-shadow:0 0 5px rgb(224, 179, 162);
+    margin-left: -5px;
+}
+header p:not(:first-child){
+    font-style: italic;
+    font-size: 1.1rem;
+    display: block;
+    margin-top: -15px;
+    color: rgb(10, 10, 10);
+    text-shadow:0 0 5px rgb(243, 240, 240);
+    margin-left: -13px;
+}
+.emo{
+    font-size: 2rem;
+    font-style: normal;
+}

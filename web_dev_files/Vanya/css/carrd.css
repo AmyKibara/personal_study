@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+.nowrap{
+    white-space: nowrap;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+body{
+      font:1.25rem cursive;
+      min-height: 100vh;
+      background-color: rgb(73, 73, 100);
+      display: flex;
+      flex-direction: column;
+      /* text-align: center;
+      flex-wrap: wrap;
+      grid-template-rows: minmax(150px, auto); */
+  }
+header,footer{
+      position: sticky;
+      background-color: antiquewhite;
+      text-align: center;
+      z-index: 1;
+      
+      
+  }
+header{
+      top: 0;
+      color: red;
+  }
+  nav{
+      background-color: aquamarine;
+      padding: 0.5rem;
+      border-bottom: 2px solid black;
+      font-weight: bolder;
+      display: flex;
+      justify-content: space-evenly;    
+  }
+  nav a:any-link{
+    color:hsl(25, 75%, 47%);
+  }
+  
+ nav :is(a:hover,a:focus) {
+    color:hsla(25, 75%, 47%, 0.646)
+  }
+
+  nav a:active{
+  color:firebrick;
+  }
+  main{
+    /* flex-grow: 1; */
+    display:flex ;
+    flex-direction:column;
+    align-items: center;
+    gap:1.5rem;
+    padding: 1rem;
+
+  }
+  footer{
+      bottom: 0;
+  }
+
+.slee{
+     scroll-margin-top:8rem;
+     width: min(100%, 350px);
+     padding:1rem;
+     background-color: rgb(11, 95, 95);
+     border: 3px solid rgb(188, 219, 14);
+     border-radius: 30px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;   
+  }
+
+  .slee:target{
+    border: 3px dashed rgb(23, 25, 24);
+  }
+
+  .slee figure{
+    display: flex;
+    flex-flow: column nowrap;
+  }
+
+  .slee img{
+      border: 5px double red;
+      border-radius: 50%; 
+  }
+
+  .slee img:not([alt]){
+    border: 10px solid salmon;
+  }
+
+  .slee:nth-child(odd){
+    background-color: papayawhip;
+  }
+
+  .slee figcaption{
+    font-weight: bolder;
+    font-size: 2rem;
+    margin: 1rem;
+    text-align: center;
+
+  }
+
+  .slee figcaption::before{
+    content: "🦒";
+    display: block;
+    
+  }
+
+  .slee figcaption::first-letter{
+    font-size: 6rem;
+  }
+  
+  .slee figcaption::first-line{
+    font-size: 6rem;
+  }
+
+
+  .slee p{
+    position: relative;
+  }
+
+  .slee p::before{
+    content: open-quote;
+    font-size: 3em;
+    position: absolute;
+    top: -0.5em;
+    left: -0.5em;
+  }
+  .slee p::after{
+    content: close-quote;
+    position: absolute;
+    font-size: 3em;
+    top:-0.5em;
+    right:-0.5em;
+  }
+  /* p{
+      margin:20px auto 5px;
+      font-size: 1.7rem;
+  } */
+  
+  @media  screen and (min-width:576px) {
+  main{
+    background-color: yellow;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 1rem;
+  }
+
+  .slee{
+    width:min(100%, 400px)
+  }
+  .slee:last-child{
+    order: -1;
+  }
+  }
+  @media  screen and (min-width:768px){
+    main{background-color: rebeccapurple;}
+    nav{
+        display: none;
+    }
+    .slee{
+        width:min(100%, 325px);
+    .slee figure{
+        flex-flow:column-reverse;
+    }
+   /*  .slee figcaption{
+        margin: 0.1em 0;
+    } */
+    .slee p{
+        margin-top: 1rem;
+    }
+    }
+  }
+  @media  screen and (min-width:992px){
+    main{background-color: firebrick;}
+    .slee{
+        width: min(100%,400px);
+    }
+    .slee:nth-child(2){
+        order: -1;
+    }
+  }
+
+  @media  screen and (min-width:992px){
+    main{
+        background-image: radial-gradient(chocolate,white);
+    }
+    .slee{
+        width: min(calc(33%-1rem),500px);
+    }
+  }
+  @media  screen and (max-height:425px) and (min-aspect-ratio:7/4){
+    h1{
+        font-size: 1.5rem;   
+  }
+  nav{
+    display: none;
+  }
+  main{
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    align-items: stretch;
+  }
+
+  .slee{
+    width(calc(33%-0.25rem),200px)
+  }
+
+  .slee figcaption, .slee p{
+    font-size:3rem;
+  }
+
+  
+
+
+  
+  
+  
+  
+  
+  
+  
+  

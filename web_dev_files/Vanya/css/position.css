@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 1.25rem;
+    font-family: cursive;
+    min-height: 200vh;
+    /* min-width: 170vw; */
+}
+
+.outer{
+    border:2px dashed #333;
+    width: 75vw;
+    height: 85vh;
+    margin: 40px auto;
+    position: relative;
+}
+
+
+    
+.absolute{
+    background-color: aquamarine;
+    position: absolute;
+    top: 0px;
+    left: 10px;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    color: #6a0707;
+    padding: 2rem;
+}.inner{
+    border: 2px solid steelblue;
+    width: 40vw;
+    height: 50vh;
+    margin: 130px auto;
+    /* position: relative; */
+
+
+}
+
+.relative{
+    background-color: #b2da13;
+    position: relative;
+    top: 300px;
+    left: 100px;
+    z-index: 1;
+}
+
+.fixed{
+    background-color: lightsalmon;
+    position: fixed;
+    top: 400px;
+
+}
+
+.sticky{
+    background-color: lightseagreen;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+}
+
+/* remember disappear left 10000px */
+
+
+/* /////////////////////////// */
+html{
+    scroll-behavior: smooth;
+}
+
+
+section{
+    height: 100vh;
+}
+.bluu{ background-color: lightsalmon;}
+.red{ background-color: slateblue;}
+.gween{ background-color: lightseagreen;}
+
+header,footer{
+    color: aqua;
+    text-align: center;
+    height: 100px;
+    ;
+
+}
+header{
+    position: sticky;
+    top: 0;
+    font-size: 3rem
+}
+footer{
+    background-color: black;
+    font-size: 2.5rem;
+    position: sticky;
+    bottom:0;
+}
+
+a:visited{
+    color: aliceblue;
+}
+
+.cleo{
+    background-color: rosybrown;
+    color: #b2da13;
+    font-size: inherit;
+    padding: 1rem;
+    position: fixed;
+    top: 30%;
+    z-index: 1;
+}
+

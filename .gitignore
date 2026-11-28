@@ -1,0 +1,17 @@
+# PlatformIO / C++ build artifacts
+.pio/
+build/
+*.o
+*.elf
+*.bin
+*.hex
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db

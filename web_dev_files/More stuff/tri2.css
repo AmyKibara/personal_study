@@ -1,0 +1,21 @@
+
+body{
+    background-color: rgb(190, 201, 129);
+    color: rgb(35, 8, 35);
+}
+a{
+    color: rgb(4, 94, 22);
+}
+a :visited{
+    color: rgb(195, 224, 48);
+}
+a :hover, a :active{
+    color: rgb(78, 148, 210);
+}
+
+table, tr, th, td, caption {
+    border: 2px solid #5926ac;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-collapse:collapse;
+    padding: 0.5rem;
+}

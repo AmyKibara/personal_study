@@ -1,0 +1,104 @@
+/* @import url("https:"); */
+/*begin reset*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{display: block;}
+/*End reset*/
+
+/*Utility classes*/
+.norap{
+    white-space: nowrap;
+}
+
+.offscreen{
+    position:absolute;
+    left: -100000px;
+}
+
+
+/*End utility classes*/
+
+body{
+    font-size: 1.25rem;
+    font-family:'Nunito', cursive;
+    min-height: 100vh;
+    background-color: antiquewhite;
+    /* background-image:url('../sitze/pics/hmmh.png'),linear-gradient(to left, lightcoral,slateblue,lightgreen);
+    background-repeat: repeat-x, no-repeat;
+    background-position:right center ; */
+    
+    background: repeat-y right center url('../sitze/pics/hmmh.png'), no-repeat linear-gradient(to left, lightcoral,slateblue,lightgreen);
+    background-size: 10%, auto;
+}
+
+.conait{
+    min-width:fit-content;
+    background-color: rgb(251,210,156);
+    background-image: url('../sitze/pics/one.png');
+    background-repeat: no-repeat;
+    background-position: top center ;
+    background-size: cover;
+}
+
+.hero{
+    
+    border-bottom:2px dotted black ;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;  
+    background-color: hsla(0, 50%, 25%, 0.30);
+}
+
+h1{
+    font-size: 300%;
+    color: rgb(7, 169, 169);
+    text-shadow: 2px 2px 5px black;
+    
+    padding: 0.25rem;
+    border-radius:10px ;
+}
+
+.profile-pic{
+    width: 35%;
+}
+
+.profile-pic img{
+    width:100%;
+    height: auto;
+    min-width: 100px;
+    border: 5px double gray;
+    border-radius: 50%;
+}
+
+.example{
+    margin-top: 1rem;
+    padding-left:20px ;
+    border: 1px solid rgb(226, 156, 15);
+}
+
+.example img{
+    width: 25%;
+    height: auto;
+}
+
+.clip{
+    font-weight: 800;
+    font-size: 10rem;
+    text-align: center;
+    
+    /* min-height: 100vh */;
+    background-image: url('../sitze/pics/hmmh.png');
+    background-size: 100%;
+    text-transform: lowercase;
+    -webkit-background-clip:text ;
+    color: transparent;
+    background-clip: text;
+    /* text-shadow: 2px 2px 5px black; */
+}

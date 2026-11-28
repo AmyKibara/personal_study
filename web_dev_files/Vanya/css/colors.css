@@ -1,0 +1,16 @@
+body{
+    font-size:22px;
+    font-family:sans-serif;
+    line-height: 1.5;
+    background:cadetblue;
+    color:#800000;
+    color:rgb(130, 218, 130);
+}
+
+p{
+    color:crimson;
+}
+.aqua{
+    color:rgba(255, 255, 255,1);
+    color:#333333d0;
+}
